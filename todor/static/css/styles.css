@@ -1,0 +1,433 @@
+
+html{
+    box-sizing: border-box;
+    font-size: 62.5%; /*1REM es 10 px*/
+}
+*, *:before, *:after{
+    box-sizing: inherit;
+}
+body{
+      font-family: "Raleway", sans-serif;
+      font-size: 1.6rem;
+      line-height: 2;
+}
+
+/**Globales*/
+h1{
+    font-size: 5rem;
+}
+h2{
+    font-size: 4rem;
+}
+h3{
+    font-size: 3rem;
+}
+h1, h2, h3{
+    font-family: "Playfair Display", serif;
+    margin: 0 0 5rem 0;
+}
+a{
+    text-decoration: none;
+    color: #000;
+}
+.contenedor{
+    max-width: 120rem;
+    margin: 0 auto;
+}
+img{
+    max-width: 100%; /*la imagen toma el tamano del contenedor  conten 300 imagen 600 */
+    display: block;
+}
+
+/*UTILIDADES*/
+.max-width{
+    max-width: 30rem;
+    height: 5rem;
+}
+
+.btn{
+    background: hsl(207, 4%, 47%);
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background .3s ease-out;
+    border-radius: 5px;
+}
+.btn:hover{
+    background: #373a30;
+}
+
+
+/*Navegacion*/
+.nav-principal{
+    
+    padding: 2rem 0;
+    display: flex;
+    flex-direction:row; /*cuatro posibles valores*/
+    /*en direccion row justify-content es para alinear horizontalmente y align-items es vertical*/
+    justify-content: space-between; /*tiene varios valores*/
+    align-items: center; /*tiene varios valores*/
+    background-color: #000;
+}
+.nav-principal a{
+    color: #fff;
+    font-size: 2.5rem;
+}
+.nav-principal a:hover{
+    color: #ffffff87;
+}
+.nav-principal .nav-link:nth-child(1){
+    margin-right: 3rem;
+}
+
+
+/*Index*/
+.contendio{
+    text-align: center;
+}
+.contendio h1{
+    margin-bottom: 0;
+}
+.contendio .desc{
+    margin-top: 0;
+}
+.contendio .botones{
+    display: flex;
+    justify-content: center;
+}
+.contendio .btn{
+    background: hsl(207, 4%, 47%);
+    display: block;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    transition: background .3s ease-out;
+    border-radius: 5px;
+}
+.contendio .btn:nth-child(1){
+    margin-right: 3rem;
+}
+.contendio .btn:hover{
+    background: #373a30;
+}
+
+
+/*Registrar*/
+.formulario{
+    max-width: 40rem;
+    margin: 0 auto;
+}
+.formulario fieldset{
+    border: 3px solid black;
+    margin-bottom: 2rem;
+    margin-top: 4rem;
+}
+.formulario legend{
+    background: #434b4f;
+    width: 100%;
+    text-align: center;
+    color: #fff;
+    text-transform: uppercase;
+    font-weight: 900;
+    padding: 1rem;
+    margin-bottom: 2rem;
+}
+.campo{
+    display: flex;
+    margin-bottom: 2rem;
+}
+.campo label{
+    flex-basis: 16rem;
+}
+.registrar{
+  display: flex;
+  justify-content: center;
+}
+
+/*Mensaje de error cuando ya se encuentra registrado un usuario*/
+.container-error{
+    background-color: #f5bbbb;
+    max-width: 60rem;
+    margin: 0 auto;
+    padding: 1rem;
+    border-radius: 1rem;
+}
+.container-error p{
+    text-align: center;
+    margin: 0;
+    font-size: 2rem;
+    color: #cf2c2c;
+}
+
+/*TAREAS*/
+.nav-tarea{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 4rem;
+    padding-right: 4rem;
+}
+.nav-tarea h1{
+    margin-bottom: 0;
+}
+
+
+
+/*iacss*/
+/*create*/
+/*
+  ESTILOS MINIMALISTAS PARA EL FORMULARIO
+  (Asume que el CSS de la navegación ya está definido en 'base.html')
+*/
+
+/* --- Estilos Generales y Tipografía --- */
+
+/* Establece una fuente limpia y el color de fondo principal a blanco */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff; /* Blanco puro */
+    color: #333; /* Gris oscuro para el texto principal */
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Estilos del Contenedor Principal (Section) --- */
+
+section {
+    max-width: 600px; /* Ancho máximo para centrar el formulario */
+    margin: 50px auto; /* Centra la sección horizontalmente */
+    padding: 20px;
+    background-color: #f7f7f7; /* Gris muy claro para el fondo del formulario/sección */
+    border-radius: 4px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Sombra sutil para darle profundidad */
+}
+
+h3 {
+    text-align: center;
+    color: #1a1a1a; /* Negro casi puro para los títulos */
+    margin-top: 0;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #ddd; /* Separador gris claro bajo el título */
+}
+
+/* --- Estilos de los Campos de Formulario --- */
+
+form div {
+    margin-bottom: 15px;
+}
+
+label {
+    display: block; /* Hace que la etiqueta ocupe su propia línea */
+    margin-bottom: 5px;
+    font-weight: bold;
+    color: #555; /* Gris medio para las etiquetas */
+}
+
+input[type="text"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc; /* Borde gris claro */
+    border-radius: 4px;
+    box-sizing: border-box; /* Incluye padding y border en el ancho total */
+    background-color: #fff; /* Fondo blanco para los campos de entrada */
+    color: #333;
+    transition: border-color 0.3s;
+}
+
+input[type="text"]:focus,
+textarea:focus {
+    border-color: #888; /* Borde gris medio al enfocar */
+    outline: none; /* Elimina el contorno predeterminado del navegador */
+}
+
+textarea {
+    resize: vertical; /* Permite redimensionar solo verticalmente */
+}
+
+/* --- Estilos del Separador (HR) --- */
+
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd; /* Línea separadora gris claro */
+    margin: 20px 0;
+}
+
+/* --- Estilos de Botones y Enlaces --- */
+
+input[type="submit"],
+form div a {
+    display: inline-block;
+    padding: 10px 15px;
+    margin-right: 10px;
+    border-radius: 4px;
+    text-decoration: none; /* Quita el subrayado de los enlaces */
+    font-weight: bold;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+}
+
+/* Botón Guardar (Color de acento primario: Negro) */
+input[type="submit"] {
+    background-color: #1a1a1a; /* Negro casi puro */
+    color: #fff; /* Texto blanco */
+    border: 1px solid #1a1a1a;
+}
+
+input[type="submit"]:hover {
+    background-color: #333; /* Gris oscuro al pasar el mouse */
+}
+
+/* Enlace Cancelar (Color de acento secundario: Gris) */
+form div a {
+    background-color: #f7f7f7; /* Gris muy claro (igual que el fondo de section) */
+    color: #555; /* Texto gris medio */
+    border: 1px solid #ccc; /* Borde gris claro */
+}
+
+form div a:hover {
+    background-color: #ddd; /* Gris claro al pasar el mouse */
+    border-color: #bbb;
+}
+/*index*/
+
+
+
+/*
+  ESTILOS MINIMALISTAS PARA LA LISTA DE TAREAS Y TABLA
+  (Asume que el CSS de la navegación principal ya está definido en 'base.html')
+*/
+
+/* --- Estilos del Contenedor Principal (Bloque Content) --- */
+
+/* Establece un ancho máximo y centra el contenido si es necesario */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff; /* Fondo principal blanco */
+    color: #333; /* Texto principal gris oscuro */
+    margin: 0;
+    padding: 0;
+}
+
+/* --- Estilos de la Navegación Específica de la Tarea (.nav-tarea) --- */
+
+.nav-tarea {
+    display: flex; /* Para alinear el título y el botón en la misma línea */
+    justify-content: space-between; /* Espacia el título y el botón */
+    align-items: center;
+    padding: 10px 0;
+    margin-bottom: 10px;
+    border-bottom: 2px solid #eee; /* Separador sutil */
+}
+
+.nav-tarea h1 {
+    color: #1a1a1a; /* Negro para el título */
+    margin: 0;
+    font-size: 1.8em;
+}
+
+/* Estilo del botón 'nuevo' */
+.nav-tarea .btn {
+    background-color: #1a1a1a; /* Negro para el botón */
+    color: #fff;
+    padding: 8px 15px;
+    text-decoration: none;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+
+.nav-tarea .btn:hover {
+    background-color: #333; /* Gris oscuro al pasar el mouse */
+}
+
+/* Asegura que el HR tenga un estilo limpio y consistente */
+hr {
+    border: 0;
+    height: 1px;
+    background-color: #ddd; /* Línea separadora gris claro */
+    margin: 15px 0;
+}
+
+/* --- Estilos de la Tabla (table) --- */
+
+table {
+    width: 100%; /* La tabla ocupa todo el ancho disponible */
+    border-collapse: collapse; /* Elimina los dobles bordes entre celdas */
+    margin-top: 20px;
+    background-color: #fff;
+    border: 1px solid #ccc; /* Borde gris muy claro para el contorno de la tabla */
+}
+
+/* --- Estilos del Encabezado de la Tabla (thead) --- */
+
+thead tr {
+    background-color: #f7f7f7; /* Gris muy claro para el fondo del encabezado */
+    border-bottom: 2px solid #ccc;
+}
+
+th {
+    text-align: left;
+    padding: 12px 15px;
+    color: #333; /* Gris oscuro para el texto del encabezado */
+    font-weight: bold;
+    border: none; /* Elimina el borde de la tabla original */
+}
+
+/* --- Estilos del Cuerpo de la Tabla (tbody) --- */
+
+tbody tr {
+    border-bottom: 1px solid #eee; /* Separador gris muy claro entre filas */
+    transition: background-color 0.2s;
+}
+
+/* Alternar colores de fondo para mejorar la legibilidad (opcional, pero limpio) */
+tbody tr:nth-child(even) {
+    background-color: #fafafa; /* Ligeramente más gris que blanco para filas pares */
+}
+
+tbody tr:hover {
+    background-color: #f0f0f0; /* Efecto hover gris claro */
+}
+
+td {
+    padding: 10px 15px;
+    border: none;
+    vertical-align: middle;
+}
+
+/* Estilos de Enlaces dentro de la tabla (Editar/Eliminar) */
+td a {
+    text-decoration: none;
+    font-weight: bold;
+    padding: 5px 8px;
+    border-radius: 3px;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Estilo para el enlace 'Editar' */
+td:nth-child(4) a {
+    color: #555; /* Gris medio */
+    border: 1px solid #ddd;
+}
+
+td:nth-child(4) a:hover {
+    background-color: #ddd;
+}
+
+/* Estilo para el enlace 'Eliminar' (puede ser más prominente con negro/gris oscuro) */
+td:nth-child(5) a {
+    color: #1a1a1a; /* Negro para destacar la acción */
+    border: 1px solid #1a1a1a;
+}
+
+td:nth-child(5) a:hover {
+    background-color: #1a1a1a;
+    color: #fff;
+}/**/

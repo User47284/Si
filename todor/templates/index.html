@@ -1,0 +1,16 @@
+{% extends 'base.html' %}
+
+{% block title %} inicio {% endblock %}
+
+{% block content %}
+    <div class="contendio">
+        <h1>Bienvenido a nuestra lista de tareas</h1>
+        <p class="desc">Lorem ipsum dolor sit amet consectetur adipisicing elit. Nulla omnis esse minus debitis. Corrupti, iure? Quis, nemo excepturi ipsum temporibus, quam assumenda quaerat dolorem sint id, ipsam sequi voluptatem distinctio.</p>
+        <hr>
+        <p>Tienes una cuenta?</p>
+        <div class="botones">
+            <a class="btn" href="{{url_for('auth.login')}}">Iniciar sesion</a>
+            <a class="btn" href="{{url_for('auth.register')}}">Registrarse</a>
+        </div>
+    </div>
+{% endblock %}
